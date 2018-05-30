@@ -6,50 +6,7 @@
 `-Pn`  
 `nmap 192.168.1.1-5 -Pn`
 
+**Scan targets from a file**  
+`-iL`  
+`nmap -iL targets.txt`  
 
-
--PS
-
--sn
-
-nmap 192.168.1.1/24 -sn
-
-Disable port scanning. Host discovery only.
-
--Pn
-
-
-
-nmap 192.168.1.1-5 -PS22-25,80
-
-TCP SYN discovery on port x.
-
-Port 80 by default
-
--PA
-
-nmap 192.168.1.1-5 -PA22-25,80
-
-TCP ACK discovery on port x.
-
-Port 80 by default
-
--PU
-
-nmap 192.168.1.1-5 -PU53
-
-UDP discovery on port x.
-
-Port 40125 by default
-
--PR
-
-nmap 192.168.1.1-1/24 -PR
-
-ARP discovery on local network
-
--n
-
-nmap 192.168.1.1 -n
-
-Never do DNS resolution
